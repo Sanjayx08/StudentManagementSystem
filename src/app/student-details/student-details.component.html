@@ -1,0 +1,27 @@
+<div class="form-wrapper">
+  <div class="form-header">
+    <h4>Student Details</h4>
+    <hr />
+  </div>
+
+  <div *ngIf="isLoading" class="alert alert-info">Loading student data...</div>
+  <div *ngIf="message" class="alert alert-warning">{{ message }}</div>
+
+  <div class="form-scroll" *ngIf="!isLoading && studentData">
+    <div class="scroll-area">
+      <p><strong>Name:</strong> {{ studentData.name }}</p>
+      <p><strong>Email:</strong> {{ studentData.email }}</p>
+      <p><strong>Phone:</strong> {{ studentData.phone }}</p>
+      <p><strong>Date of Birth:</strong> {{ formatDate(studentData.dateOfBirth) }}</p>
+      <p><strong>Gender:</strong> {{ studentData.gender }}</p>
+      <p><strong>Course:</strong> {{ studentData.course }}</p>
+      <p><strong>Percentage:</strong> {{ studentData.percentage }}%</p>
+      <p><strong>Admission Date:</strong> {{ formatDate(studentData.admissionDate) }}</p>
+      <p><strong>Address:</strong> {{ studentData.address }}</p>
+    </div>
+
+    <div class="form-footer mt-3">
+      <a routerLink="/students" class="btn btn-secondary w-100">Back to List</a>
+    </div>
+  </div>
+</div>

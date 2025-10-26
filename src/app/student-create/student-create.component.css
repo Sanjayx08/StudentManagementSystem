@@ -1,0 +1,57 @@
+.form-wrapper {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  max-width: 700px;
+  margin: 0 auto;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.form-header {
+  flex-shrink: 0;
+  padding: 15px 20px 0;
+  background: #fff;
+  z-index: 2;
+}
+
+/* Scrollable middle section */
+.form-scroll {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  overflow: hidden;
+  padding: 0 20px 20px;
+}
+
+.scroll-area {
+  flex: 1;
+  overflow-y: auto;
+  padding-right: 10px;
+}
+
+.scroll-area::-webkit-scrollbar {
+  width: 8px;
+}
+
+.scroll-area::-webkit-scrollbar-thumb {
+  background: #007bff;
+  border-radius: 10px;
+}
+
+.scroll-area::-webkit-scrollbar-thumb:hover {
+  background: #0056b3;
+}
+
+.form-footer {
+  flex-shrink: 0;
+  padding: 15px 20px;
+  background: #fff;
+  border-top: 1px solid #ddd;
+}
+
+.text-danger {
+  font-size: 0.85rem;
+}

@@ -19,9 +19,7 @@ export class LoginpageComponent {
       password: ['', [Validators.required, Validators.minLength(6)]]
     });
   }
-
   
-
   onSubmit() {
     if (this.loginForm.valid) {
       console.log('Login Data:', this.loginForm.value);
